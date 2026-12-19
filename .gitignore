@@ -1,0 +1,13 @@
+# Generated packages / builds
+/dist/
+__pycache__/
+*.py[cod]
+
+# Local settings and backups (never commit)
+settings.json
+backup-*/
+runasmid-transaction.json
+runasmid-pending-old/
+runasmid-installer.lock
+*.lock
+*.pnm

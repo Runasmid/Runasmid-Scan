@@ -1,0 +1,570 @@
+# Copyright (C) 2026 Arne Otto
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+msgid ""
+msgstr ""
+"Project-Id-Version: RÚNASMID Scan 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 14:43+0000\n"
+"PO-Revision-Date: 2026-12-18 00:00+0100\n"
+"Last-Translator: Arne Otto (with ChatGPT assistance)\n"
+"Language: en\n"
+"Language-Team: English\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "1 Seite erfasst – Scan läuft …"
+msgstr "1 page captured – scanning …"
+
+msgid ""
+"<span size=\"large\" weight=\"bold\">Scanner</span>\n"
+"\n"
+"• <b>Scanner</b>\n"
+"   Gewünschtes Gerät auswählen. Die Liste bleibt gespeichert.\n"
+"\n"
+"• <b>Scanner suchen</b>\n"
+"   Geräteliste manuell aktualisieren.\n"
+"\n"
+"• <b>Kalibrieren</b>\n"
+"   Horizontale und vertikale Lage des Flachbett-Scanbereichs korrigieren, wenn Scan und Auswahlrahmen nicht übereinstimmen. Mit der Checkbox im Kalibrierungsfenster und Speichern werden die aktuellen Werte als Standardwerte für dieses Gerät hinterlegt. Zurücksetzen lädt diese; ohne eigene Standardwerte gelten die Programmvorgaben.\n"
+"\n"
+"• <b>Auflösung</b>\n"
+"   Detailgrad in dpi wählen.\n"
+"\n"
+"• <b>Farbmodus</b>\n"
+"   Farbe, Graustufen oder Schwarzweiß wählen.\n"
+"\n"
+"• <b>Scanquelle</b>\n"
+"   Flachbett oder Dokumenteneinzug wählen, sofern vom Scanner unterstützt. Beim Dokumenteneinzug steht keine Vorschau zur Verfügung. Der Auswahlrahmen wird nicht verwendet; die Scanfläche bestimmt das Papierformat. Alle Seiten werden automatisch als nummerierte Ebenen geöffnet; die erste Seite liegt oben.\n"
+"\n"
+"• <b>Papierformat</b>\n"
+"   Beim Dokumenteneinzug das passende Papierformat oder den maximalen Scanbereich wählen. Bei Benutzerdefiniert Breite und Höhe in Millimetern eingeben. Vor dem Scan werden die Maße mit dem vom Treiber gemeldeten zulässigen Scanbereich verglichen und ggf. an dessen Schrittweiten angepasst. Bei unzulässigen Maßen erscheint eine Fehlermeldung. Die tatsächliche Größe des eingelegten Papiers wird nicht erkannt. Beim Flachbett ist dieses Feld deaktiviert; der Auswahlrahmen bestimmt den Scanbereich.\n"
+"\n"
+"<span size=\"large\" weight=\"bold\">Bildkorrekturen</span>\n"
+"\n"
+"• <b>Helligkeit / Kontrast</b>\n"
+"   Helligkeit und Tonwertunterschiede einstellen.\n"
+"\n"
+"• <b>Gamma</b>\n"
+"   Mittlere Tonwerte verändern.\n"
+"\n"
+"• <b>Schwarzpunkt / Weißpunkt</b>\n"
+"   Dunkle und helle Tonwertgrenzen festlegen.\n"
+"\n"
+"• <b>SW-Schwelle</b>\n"
+"   Grenzwert für Schwarzweiß; nur in diesem Modus aktiv.\n"
+"\n"
+"• <b>Speichern</b>\n"
+"   Scanparameter und Bildkorrekturen als gerätebezogene Vorgaben sichern.\n"
+"\n"
+"• <b>Laden</b>\n"
+"   Gespeicherte Vorgaben wiederherstellen.\n"
+"\n"
+"• <b>Zurücksetzen</b>\n"
+"   Nur die Bildkorrekturen auf ihre Ausgangswerte zurücksetzen.\n"
+"\n"
+"<span size=\"large\" weight=\"bold\">Auswahl</span>\n"
+"\n"
+"• <b>Maus</b>\n"
+"   Kanten und Ecken ziehen; innen den Rahmen verschieben. Nur mit Strg + linker Maustaste und Ziehen eine neue Auswahl erstellen. Ein Klick außerhalb des Rahmens verändert ihn nicht.\n"
+"\n"
+"• <b>RollOver und Pfeiltasten</b>\n"
+"   Hervorgehobene Kante oder Ecke feinjustieren. Ohne aktive Kante den ganzen Rahmen verschieben.\n"
+"\n"
+"• <b>Umschalt + Pfeiltasten</b>\n"
+"   Zehn statt eines rechnerischen Scanpixels bewegen.\n"
+"\n"
+"• <b>Speichern</b>\n"
+"   Aktuellen Auswahlrahmen sichern.\n"
+"\n"
+"• <b>Laden</b>\n"
+"   Gespeicherten Auswahlrahmen wiederherstellen.\n"
+"\n"
+"• <b>Zurücksetzen</b>\n"
+"   Gesamte Scanfläche auswählen.\n"
+"\n"
+"• <b>Automatisch auswählen</b>\n"
+"   Nach einem Vorschau-Scan den Rahmen an den erkannten Bildinhalt anpassen, nicht an die Papierkanten. Ein Sicherheitsrand von etwa 2 mm wird hinzugefügt. Wird kein Inhalt erkannt, wird der Rahmen auf die gesamte Scanfläche zurückgesetzt.\n"
+"\n"
+"• <b>Nach jedem Vorschau-Scan automatisch auswählen</b>\n"
+"   Die Inhaltserkennung nach jeder neuen Vorschau automatisch ausführen. Wird kein Inhalt erkannt, wird der Rahmen auf die gesamte Scanfläche zurückgesetzt. Die Option wird gespeichert. Der Rahmen kann anschließend weiterhin manuell angepasst werden.\n"
+"\n"
+"<span size=\"large\" weight=\"bold\">Scannen</span>\n"
+"\n"
+"• <b>Vorschau</b>\n"
+"   Flachbett einlesen und Ausschnitt wählen.\n"
+"\n"
+"• <b>Scannen und öffnen</b>\n"
+"   Gewählten Bereich in GIMP übernehmen.\n"
+"\n"
+"• <b>Abbrechen</b>\n"
+"   Scannerfenster schließen."
+msgstr ""
+"<span size=\"large\" weight=\"bold\">Scanner</span>\n"
+"\n"
+"• <b>Scanner</b>\n"
+"   Select a device. The device list is saved.\n"
+"\n"
+"• <b>Find scanners</b>\n"
+"   Refresh the device list manually.\n"
+"\n"
+"• <b>Calibrate</b>\n"
+"   Correct the horizontal and vertical flatbed scan offsets if the actual scan does not match the selection. Select the checkbox in the calibration dialog and click Save to store the current values as defaults for this device. Reset loads these values; if no custom defaults have been set, the built-in defaults are used.\n"
+"\n"
+"• <b>Resolution</b>\n"
+"   Choose the level of detail in dpi.\n"
+"\n"
+"• <b>Color mode</b>\n"
+"   Choose color, grayscale or black and white.\n"
+"\n"
+"• <b>Scan source</b>\n"
+"   Choose the flatbed or document feeder, depending on the scanner. Preview is unavailable in document feeder mode. The selection frame is not used; the paper size determines the scan area. All pages open automatically as numbered layers, with the first page on top.\n"
+"\n"
+"• <b>Paper size</b>\n"
+"   In document feeder mode, select the appropriate paper size or Maximum scan area. Choose Custom to enter the width and height in millimeters. Before scanning, the dimensions are checked against the scan area reported by the driver and adjusted to the supported increments if necessary. Invalid dimensions produce an error message. The actual size of the paper loaded is not detected. In flatbed mode, this field is disabled; the selection frame determines the scan area.\n"
+"\n"
+"<span size=\"large\" weight=\"bold\">Image adjustments</span>\n"
+"\n"
+"• <b>Brightness / Contrast</b>\n"
+"   Adjust brightness and tonal contrast.\n"
+"\n"
+"• <b>Gamma</b>\n"
+"   Adjust midtones.\n"
+"\n"
+"• <b>Black point / White point</b>\n"
+"   Set the dark and light tonal limits.\n"
+"\n"
+"• <b>B&amp;W threshold</b>\n"
+"   Set the threshold for black and white; active only in that mode.\n"
+"\n"
+"• <b>Save</b>\n"
+"   Save scan parameters and image adjustments as device-specific defaults.\n"
+"\n"
+"• <b>Load</b>\n"
+"   Restore the saved defaults.\n"
+"\n"
+"• <b>Reset</b>\n"
+"   Restore only the image adjustments to their initial values.\n"
+"\n"
+"<span size=\"large\" weight=\"bold\">Selection</span>\n"
+"\n"
+"• <b>Mouse</b>\n"
+"   Drag edges or corners to resize the selection. Drag inside the frame to move it. Hold Ctrl and drag with the left mouse button to create a new selection. Clicking outside the frame does not change it.\n"
+"\n"
+"• <b>Hover and arrow keys</b>\n"
+"   Fine-tune the highlighted edge or corner. If no edge or corner is active, move the entire frame.\n"
+"\n"
+"• <b>Shift + arrow keys</b>\n"
+"   Move ten calculated scan pixels instead of one.\n"
+"\n"
+"• <b>Save</b>\n"
+"   Save the current selection.\n"
+"\n"
+"• <b>Load</b>\n"
+"   Restore the saved selection.\n"
+"\n"
+"• <b>Reset</b>\n"
+"   Select the entire scan area.\n"
+"\n"
+"• <b>Auto-select</b>\n"
+"   After a preview scan, adjust the selection frame to the detected image content rather than the paper edges. A safety margin of about 2 mm is added. If no content is detected, the frame is reset to the entire scan area.\n"
+"\n"
+"• <b>Auto-select after every preview scan</b>\n"
+"   Detect content automatically after each new preview. If no content is detected, the frame is reset to the entire scan area. This option is saved. The frame can still be adjusted manually afterwards.\n"
+"\n"
+"<span size=\"large\" weight=\"bold\">Scanning</span>\n"
+"\n"
+"• <b>Preview</b>\n"
+"   Preview the flatbed and select an area.\n"
+"\n"
+"• <b>Scan and open</b>\n"
+"   Import the selected scan area into GIMP.\n"
+"\n"
+"• <b>Cancel</b>\n"
+"   Close the scanner window."
+
+msgid "Abbrechen"
+msgstr "Cancel"
+
+msgid "Abbruch …"
+msgstr "Canceling …"
+
+msgid "Als gerätespezifische Standardwerte speichern"
+msgstr "Save as device-specific defaults"
+
+msgid "Auf den Scanner konnte nicht zugegriffen werden. Bitte überprüfen Sie die Verbindung zum Scanner und versuchen Sie es erneut."
+msgstr "Could not access the scanner. Please check the connection and try again."
+
+msgid "Auflösung"
+msgstr "Resolution"
+
+msgid "Ausschnitt außerhalb der Fläche"
+msgstr "Selection outside scan area"
+
+msgid "Ausschnitt zu klein"
+msgstr "Selection too small"
+
+msgid "Auswahl"
+msgstr "Selection"
+
+msgid "Auswahlrahmen geladen."
+msgstr "Selection loaded."
+
+msgid "Auswahlrahmen gespeichert."
+msgstr "Selection saved."
+
+msgid "Automatisch auswählen"
+msgstr "Auto-select"
+
+msgid "Benutzerdefiniert"
+msgstr "Custom"
+
+msgid "Bildkorrektur benötigt ein 8-Bit-PNM-Bild."
+msgstr "Image adjustment requires an 8-bit PNM image."
+
+msgid "Bildkorrekturen"
+msgstr "Image adjustments"
+
+msgid "Bildkorrekturen werden angewendet …"
+msgstr "Applying image adjustments …"
+
+#, python-brace-format
+msgid "Bildkorrekturen: Seite {page} von {total} …"
+msgstr "Image adjustments: page {page} of {total} …"
+
+msgid "Bitte Papierformat wählen."
+msgstr "Please select a paper size."
+
+msgid "Bitte Scanner auswählen."
+msgstr "Please select a scanner."
+
+msgid "Bitte warten …"
+msgstr "Please wait …"
+
+msgid "Breite (mm)"
+msgstr "Width (mm)"
+
+msgid "DIN A4"
+msgstr "A4"
+
+msgid "DIN A5"
+msgstr "A5"
+
+msgid "Das Scannerfenster ist bereits geöffnet."
+msgstr "The scanner window is already open."
+
+msgid "Der Scanner ist noch belegt. Bitte warten Sie kurz und versuchen Sie es erneut."
+msgstr "The scanner is still busy. Please wait a moment and try again."
+
+msgid "Der Schwarzpunkt muss kleiner als der Weißpunkt sein."
+msgstr "Black point must be lower than white point."
+
+msgid "Der Vorgang konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut. Technische Details stehen in der Terminalausgabe."
+msgstr "The operation could not be completed. Please try again. Technical details are available in the terminal output."
+
+msgid "Die Scannerabdeckung ist geöffnet. Bitte schließen Sie sie."
+msgstr "The scanner cover is open. Please close it."
+
+msgid "Dokument einscannen"
+msgstr "Scan document"
+
+msgid "Dokument wird eingelesen …"
+msgstr "Scanning document …"
+
+msgid "Dokumente werden gescannt …"
+msgstr "Scanning documents …"
+
+msgid "Dokumenteneinzug"
+msgstr "Document feeder"
+
+msgid "Einstellungen konnten nicht gespeichert werden."
+msgstr "Settings could not be saved."
+
+msgid "Farbe"
+msgstr "Color"
+
+msgid "Farbmodus"
+msgstr "Color mode"
+
+msgid "Fertig"
+msgstr "Done"
+
+msgid "Flachbett"
+msgstr "Flatbed"
+
+msgid ""
+"Forged in Code.\n"
+"Schlank. Komfortabel. Funktional.\n"
+"GIMP 3 · SANE"
+msgstr ""
+"Forged in Code.\n"
+"Lean. Convenient. Functional.\n"
+"GIMP 3 · SANE"
+
+msgid "GIMP konnte den Scan nicht öffnen."
+msgstr "GIMP could not open the scan."
+
+msgid "Geräte-Standardwerte gespeichert."
+msgstr "Device defaults saved."
+
+msgid "Graustufen"
+msgstr "Grayscale"
+
+msgid "Helligkeit"
+msgstr "Brightness"
+
+msgid "Hilfe und Bedienung"
+msgstr "Help and controls"
+
+msgid "Horizontal (X) in mm"
+msgstr "Horizontal (X) in mm"
+
+msgid "Höhe (mm)"
+msgstr "Height (mm)"
+
+msgid "Inhalt automatisch ausgewählt."
+msgstr "Content automatically selected."
+
+msgid "Kalibrieren …"
+msgstr "Calibrate …"
+
+msgid "Kein Inhalt erkannt. Gesamte Scanfläche ausgewählt."
+msgstr "No content detected. Entire scan area selected."
+
+msgid "Kein Scanner gefunden"
+msgstr "No scanner found"
+
+msgid "Kein Scanner gefunden."
+msgstr "No scanner found."
+
+msgid "Kein unterstützter Farbmodus"
+msgstr "No supported color mode"
+
+msgid "Keine Seiten eingelesen. Bitte Papier einlegen."
+msgstr "No pages scanned. Please load paper."
+
+msgid "Keine unterstützte Auflösungsoption"
+msgstr "No supported resolution option"
+
+msgid "Kontrast"
+msgstr "Contrast"
+
+msgid "Laden"
+msgstr "Load"
+
+msgid "Loki (virtueller Testscanner)"
+msgstr "Loki (virtual test scanner)"
+
+msgid "Maximaler Scanbereich"
+msgstr "Maximum scan area"
+
+msgid "Nach jedem Vorschau-Scan automatisch auswählen"
+msgstr "Auto-select after every preview scan"
+
+msgid "Nicht unterstützte Geometrie"
+msgstr "Unsupported geometry"
+
+msgid "Noch kein Auswahlrahmen gespeichert."
+msgstr "No saved selection yet."
+
+msgid "Papierabmessungen"
+msgstr "Paper dimensions"
+
+msgid "Papierformat"
+msgstr "Paper size"
+
+msgid "Papierformat wird vom Scanner nicht unterstützt. Bitte kleineres Format wählen."
+msgstr "Paper size not supported by scanner. Please select a smaller size."
+
+msgid "Papierstau im Scanner. Bitte entfernen Sie das gestaute Papier."
+msgstr "Paper jam. Please remove the jammed paper."
+
+msgid ""
+"Positive Werte: rechts / unten.\n"
+"Zurücksetzen lädt die gespeicherten Standardwerte dieses Scanners.\n"
+"Ohne eigene Standardwerte gelten die Programmvorgaben."
+msgstr ""
+"Positive values: right / down.\n"
+"Reset loads the saved defaults for this scanner.\n"
+"If no custom defaults have been saved, the built-in defaults are used."
+
+msgid "Randkorrektur: unerwartetes Scanformat oder Bildbreite."
+msgstr "Edge correction: unexpected scan format or image width."
+
+msgid "Rúnasmid – Hilfe und Bedienung"
+msgstr "Rúnasmid – Help and controls"
+
+msgid "SW-Schwelle"
+msgstr "B&W threshold"
+
+msgid "Scan fehlgeschlagen"
+msgstr "Scan failed"
+
+msgid "Scan wird abgebrochen …"
+msgstr "Canceling scan …"
+
+msgid "Scan wird in GIMP geöffnet …"
+msgstr "Opening scan in GIMP …"
+
+msgid "Scan über SANE als neues Bild öffnen"
+msgstr "Open a SANE scan as a new image"
+
+msgid "Scannen fehlgeschlagen. Technische Details stehen in der Terminalausgabe."
+msgstr "Scanning failed. Technical details are available in the terminal output."
+
+msgid "Scannen und öffnen"
+msgstr "Scan and open"
+
+msgid "Scannen – Bitte warten"
+msgstr "Scan – Please wait"
+
+msgid "Scannen …"
+msgstr "Scan …"
+
+msgid "Scanner bereit."
+msgstr "Scanner ready."
+
+msgid "Scanner ist noch beschäftigt."
+msgstr "Scanner is still busy."
+
+msgid "Scanner kalibrieren"
+msgstr "Calibrate scanner"
+
+msgid "Scanner meldet keine nutzbare Papiergeometrie."
+msgstr "Scanner reports no usable paper geometry."
+
+msgid "Scanner nicht erreichbar."
+msgstr "Scanner unreachable."
+
+msgid "Scanner nicht mehr gefunden."
+msgstr "Scanner no longer found."
+
+msgid "Scanner suchen"
+msgstr "Find scanners"
+
+msgid "Scanner werden gesucht …"
+msgstr "Finding scanners …"
+
+msgid "Scanner wird gesucht …"
+msgstr "Finding scanner …"
+
+msgid "Scanner wählen"
+msgstr "Select scanner"
+
+msgid "Scannerkalibrierung gespeichert."
+msgstr "Scanner calibration saved."
+
+msgid "Scanneroptionen werden gelesen …"
+msgstr "Reading scanner options …"
+
+msgid "Scannersuche fehlgeschlagen"
+msgstr "Scanner discovery failed"
+
+msgid "Scannersuche fehlgeschlagen."
+msgstr "Scanner search failed."
+
+msgid "Scannerverbindung wird erneuert …"
+msgstr "Reconnecting to scanner …"
+
+msgid "Scanquelle"
+msgstr "Scan source"
+
+msgid "Schließen"
+msgstr "Close"
+
+msgid "Schwarzpunkt"
+msgstr "Black point"
+
+msgid "Schwarzweiß"
+msgstr "Black and white"
+
+msgid "Seite 01"
+msgstr "Page 01"
+
+#, python-brace-format
+msgid "Seite {page:02d}"
+msgstr "Page {page:02d}"
+
+#, python-brace-format
+msgid "Seite {page} konnte nicht eingefügt werden."
+msgstr "Could not insert page {page}."
+
+#, python-brace-format
+msgid "Seite {page} konnte nicht geöffnet werden."
+msgstr "Could not open page {page}."
+
+msgid "Softwarezuschnitt: nicht unterstütztes Format"
+msgstr "Software cropping: unsupported format"
+
+msgid "Speichern"
+msgstr "Save"
+
+msgid "Standard"
+msgstr "Default"
+
+msgid "Standard gespeichert."
+msgstr "Defaults saved."
+
+msgid "Stapelende erkannt …"
+msgstr "End of stack detected …"
+
+msgid "US-Legal"
+msgstr "US Legal"
+
+msgid "US-Letter"
+msgstr "US Letter"
+
+msgid "Ungültige Auflösung"
+msgstr "Invalid resolution"
+
+msgid "Ungültiger PNM-Header"
+msgstr "Invalid PNM header"
+
+msgid "Ungültiger Rahmen"
+msgstr "Invalid selection"
+
+msgid "Unvollständige Scandatei."
+msgstr "Incomplete scan file."
+
+msgid "Unvollständige Scanzeile"
+msgstr "Incomplete scan line"
+
+msgid "Unvollständiger PNM-Kopf."
+msgstr "Incomplete PNM header."
+
+msgid "Vertikal (Y) in mm"
+msgstr "Vertical (Y) in mm"
+
+msgid "Vorschau"
+msgstr "Preview"
+
+msgid "Vorschau fehlgeschlagen"
+msgstr "Preview failed"
+
+msgid "Weißpunkt"
+msgstr "White point"
+
+msgid "Zeitlimit beim Scannerzugriff überschritten."
+msgstr "Scanner access timed out."
+
+msgid "Zurücksetzen"
+msgstr "Reset"
+
+msgid "scanimage wurde nicht gefunden. Bitte SANE installieren."
+msgstr "scanimage was not found. Please install SANE."
+
+#, python-brace-format
+msgid "{count} Seiten erfasst – Scan läuft …"
+msgstr "{count} pages captured – scanning …"
+
+#, python-format
+msgid "Über Rúnasmid Scan %s"
+msgstr "About Rúnasmid Scan %s"
+
+msgid "RÚNASMID freiwillig unterstützen – öffnet Ko-fi im Browser."
+msgstr "Support RÚNASMID voluntarily – opens Ko-fi in your browser."
+
+msgid "Die Unterstützungsseite konnte nicht im Browser geöffnet werden."
+msgstr "The support page could not be opened in your browser."
