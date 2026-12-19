@@ -1,5 +1,23 @@
 # RÚNASMID Scan 2.0
 
+<!-- installer-download -->
+
+## Download / Installation
+
+**[⬇ Download RÚNASMID Scan 2.0 – Beta 10 (Installer ZIP)](https://github.com/Runasmid/Runasmid-Scan/releases/download/v2.0-beta.10/Runasmid-Scan-2.0-Beta-10.zip)**
+
+[SHA-256 Checksum / Prüfsumme](https://github.com/Runasmid/Runasmid-Scan/releases/download/v2.0-beta.10/Runasmid-Scan-2.0-Beta-10.zip.sha256) · [Release Notes](https://github.com/Runasmid/Runasmid-Scan/releases/tag/v2.0-beta.10)
+
+**EN:** Download the installer ZIP above, not the source
+code archive from the green Code button.
+
+**DE:** Das Installationspaket bitte über den obigen Link
+herunterladen, nicht über den grünen Code-Button.
+
+---
+
+
+
 **Born from practice. Forged for practice.**  
 **Aus der Praxis entstanden. Für die Praxis geschmiedet.**
 
